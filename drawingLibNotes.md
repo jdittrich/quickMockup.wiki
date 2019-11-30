@@ -1,8 +1,8 @@
-#General observations
+# General observations
 * How are primary objects and UI (e.g. handles, tooltips, etc.) separated, if at all=
 * How snappy is drag and drop?
 
-#Libraries
+# Libraries
 ## draw 2 d 
 
 * Framework for diagramming applications
