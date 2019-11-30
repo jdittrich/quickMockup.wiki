@@ -10,6 +10,8 @@
 
 ### Extending behavior of canvas and objects
 
+* The library follows a class-ish structure. The class methods are often empty and to be overwritten by the instances. See, e.g. [command](https://github.com/freegroup/draw2d/blob/master/src/command/Command.js) which then is extended by [the instances](https://github.com/freegroup/draw2d/tree/master/src/command)
+
 ### Undo/Redo Stack
 There is a command stack. All commands extend the [command class](https://github.com/freegroup/draw2d/blob/master/src/command/Command.js). For each command (e.g. [add](https://github.com/freegroup/draw2d/blob/master/src/command/CommandAdd.js#L49)) there seems to be a counter-command (e.g. [remove](https://github.com/freegroup/draw2d/blob/master/src/command/CommandAdd.js#L68). 
 
