@@ -18,5 +18,6 @@ There is a command stack. All commands extend the [command class](https://github
 Note: How are the commands called?
 
 ### Event handling
+* converts to canvas coordinates to get positions (see e.g. [this canvas method](https://github.com/freegroup/draw2d/blob/master/src/Canvas.js#L187))
 
 ## konvajs.org
