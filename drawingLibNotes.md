@@ -21,3 +21,5 @@ Note: How are the commands called?
 * converts to canvas coordinates to get positions (see e.g. [this canvas method](https://github.com/freegroup/draw2d/blob/master/src/Canvas.js#L187))
 
 ## konvajs.org
+Object Oriented API 2d canvas library implemented in type script
+
