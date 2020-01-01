@@ -24,9 +24,13 @@ Assume that a reflow is triggered as soon as elements do overlap (needs refineme
 
 Assume that elements have a direction to go in their container, e.g. "upper left corner"
 
-All Examples I can think of currently would only reflow in one direction, horizontal or vertical. <br> Vertical reflow:
-![deleting header image ](https://user-images.githubusercontent.com/3416487/71646499-f3f2d000-2ce9-11ea-8ec4-5d9eafc5893a.png) <br> Horizontal Reflow: ![rearrange sidebar](https://user-images.githubusercontent.com/3416487/71646458-467fbc80-2ce9-11ea-96d9-43152fac8e89.png)
+All Examples I can think of currently would only reflow in one direction, horizontal or vertical. 
+
+ Vertical reflow:<br>
+![deleting header image ](https://user-images.githubusercontent.com/3416487/71646499-f3f2d000-2ce9-11ea-8ec4-5d9eafc5893a.png) 
+
+Horizontal Reflow:<br> ![rearrange sidebar](https://user-images.githubusercontent.com/3416487/71646458-467fbc80-2ce9-11ea-96d9-43152fac8e89.png)
 
 If the elements which movement triggers the reflow take up the whole space in their container either vertically or horizontally, the direction for the reflow is clear. 
 
-Furthermore, for elements that do not take up the whole space in one direction it could be assumed that they fill up empty space in the container, thus implicitly determining direction. 
+For elements that do not take up the whole space in one direction it could be assumed that they fill up empty space in the container, thus implicitly determining direction: <br> ![determine direction via implicit expansion](https://user-images.githubusercontent.com/3416487/71646804-f0147d00-2cec-11ea-9f17-72d6d1d508cb.png) 
