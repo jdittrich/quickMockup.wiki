@@ -18,6 +18,6 @@
 **Possible Results**
 * Drag Widgets but draw containers (as minimal amount of elements that have most useful constraints)
   * Both can be decorated with border, background…
-* "[Autolayout](Autolayouts)" (which paper does not have)
+* "[Auto-reflows](Autoreflow)" (which paper does not have)
   * Heuristics for swapping element positions
   * Push things most right or most top etc. 
