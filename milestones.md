@@ -13,8 +13,8 @@
  
 
 Possible results
-* Drag element, draw container (as minimal amount of elements that have most useful constraints)
-  * Both can be decorated with border, background
+* Drag Widgets but draw containers (as minimal amount of elements that have most useful constraints)
+  * Both can be decorated with border, background…
 * "Autolayout" (which paper does not have)
   * Heuristics for swapping element positions
   * Push things most right or most top etc. 
