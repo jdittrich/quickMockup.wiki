@@ -21,3 +21,4 @@
 * "[Auto-reflows](Autoreflow)" (which paper does not have)
   * Heuristics for swapping element positions
   * Push things most right or most top etc. 
+* Chat integration (e.g. Mattermost)
