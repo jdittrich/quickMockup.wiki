@@ -25,5 +25,7 @@ Object Oriented API 2d canvas library implemented in type script
 
 * Base class of [Node](https://konvajs.org/api/Konva.Node.html) from which shapes, layers and even stage inherit
     * Among other things, provides the methods for [drag and drop](https://konvajs.org/api/Konva.Node.html#startDrag__anchor), destroy, clone.
+    * Container holds things, stage, layers inherit from it
+    * No undo-redo included
 
 
