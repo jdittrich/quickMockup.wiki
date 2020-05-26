@@ -56,3 +56,6 @@ Properties:
 methods:
 * undo
 * do
+
+# Notes:
+Instead of relying on inheritance, we could also try to use traits – there are several combinations of behaviors like "needs to have and render children Elements" (for canvas and at least some DocumentElements), "needs to change data based on drag events" (DocumentElements, ControlElements), 
