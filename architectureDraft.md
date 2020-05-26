@@ -58,4 +58,5 @@ methods:
 * do
 
 # Notes:
-Instead of relying on inheritance, we could also try to use traits – there are several combinations of behaviors like "needs to have and render children Elements" (for canvas and at least some DocumentElements), "needs to change data based on drag events" (DocumentElements, ControlElements), 
+* Instead of relying on inheritance, we could also try to use traits – there are several combinations of behaviors like "needs to have and render children Elements" (for canvas and at least some DocumentElements), "needs to change data based on drag events" (DocumentElements, ControlElements)…
+* The management of children element for Canvas and DocumentElements can be fairly simple as there should be no deep hierarchies and whatnot. Simply Redrawing everything on call of a canvas.redraw() should be no problem and adding caching should also be easy, since child elements are not influenced by their parents (except that they, scene-graph-y  are moved with their parents
