@@ -9,6 +9,8 @@ Description: Abstract class implementing basic methods for anything that can be 
 
 ### DocumentElement
 
+![image of a wireframe button](https://user-images.githubusercontent.com/3416487/82900265-8aa38000-9f5c-11ea-8498-022f6f3b6dd9.png)
+
 Description: Content of the document (in contrast to a handle, which is not content itself). 
 
 Extends: Node
@@ -24,6 +26,8 @@ Properties:
 * Canvas (Canvas)
 
 ### ControlElement
+![image of control handles](https://user-images.githubusercontent.com/3416487/82900321-a27b0400-9f5c-11ea-8889-a3e32a6c2a4e.png)
+
 Description: _An element that is not content, but is rather used to change data or to highlight something_ 
 Extends: Node
 
@@ -39,6 +43,8 @@ Properties:
 * Zoom (Number)
 
 # Commands
+
+![undo redo buttons](https://user-images.githubusercontent.com/3416487/82900427-cc342b00-9f5c-11ea-8d69-d73be23cca43.png)
 
 ## Command Stack
 Description: Stack with commands for undo/redo
