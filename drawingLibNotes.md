@@ -3,6 +3,17 @@
 * How snappy is drag and drop?
 
 # Libraries
+
+There seem to be several genres of libraries
+
+1. Libraries that focus diagramming applications (draw2d, mxgraph): They bring along almost all parts needed but they can be a bit tricky if you go against their prescribed way (after all, they are for diagramming). So e.g. nesting elements can be a bit cumbersome. 
+2. Interactive Drawing Libraries (konva.js, paper.js): They bring a lot of well working primitives for working with shapes, interactions and animations. The downside is that, if HTML would do fine (particularly for text rendering or defining components!), they do need to reimplement everything since they draw on canvas. 
+3. general purpose MVVMs (vue.js, react): Bring along rather few helps for drag based interactivity. So all the questions of who-drags-what and mapping mouse input and element positions based on pan and zoom need to be done manually.  Work with HTML, so all that works there can be used. 
+
+## vue.js
+
+* General purpose MVVM, no special purpose 
+
 ## draw 2 d 
 
 * Framework for diagramming applications
